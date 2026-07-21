@@ -1,0 +1,15 @@
+PHASE 1 REPORT
+========================================
+Rows: 1599
+Skewness: 14.938790986095102
+Kurtosis: 256.53573991410934
+ANOVA p-value: 0.0
+Chi-square p-value: 1.5884104512772416e-28
+
+Class Distribution:
+severity
+No Fatalities    0.844278
+Low              0.105066
+Medium           0.046279
+High             0.004378
+Name: proportion, dtype: float64

@@ -1,0 +1,250 @@
+accident_date,aircraft_type,registration,operator,fatalities,location,damage,year,month,severity,fatality_log,year_fatal_interaction,aircraft_type_enc,operator_enc
+2019-01-14,Boeing 707-3J9C,EP-CPP,"Saha Air, lsf Islamic Republic of Iran Air Force - IRIAF",15.0,Fat'h Airport,w/o,2019,1,Medium,2.772588722239781,30285.0,127,772
+2019-01-21,Aero Modifications AMI DC-3-65TP,N467KS,Priority Air Charter,2.0,"SE of Kidron-Stoltzfus Airfield, OH",sub,2019,1,Low,1.0986122886681098,4038.0,10,697
+2019-01-29,Beechcraft B200 King Air,N13LY,Guardian Flight,3.0,"32 km W off Kake, AK",w/o,2019,1,Low,1.3862943611198906,6057.0,115,426
+2019-01-30,Beechcraft 200 Super King Air,C-GTUC,Air Tindi,2.0,"39 km ESE of Whatì/Lac La Martre Airport, NT (YLE)",w/o,2019,1,Low,1.0986122886681098,4038.0,105,89
+2019-02-08,Convair C-131B Samaritan,N145GT,Conquest Air Cargo,1.0,"21 km E off Bay Harbor Islands, FL",w/o,2019,2,Low,0.6931471805599453,2019.0,403,270
+2019-02-23,Boeing 767-375ER (BCF) (WL),N1217A,"Amazon Air, opb Atlas Air",3.0,"Trinity Bay, near Anahuac, TX",w/o,2019,2,Low,1.3862943611198906,6057.0,258,119
+2019-02-24,Boeing 737-8E9 (WL),S2-AHV,Biman Bangladesh Airlines,1.0,Chittagong-Shah Amanat International Airport (CGP),min,2019,2,Low,0.6931471805599453,2019.0,196,200
+2019-03-09,Douglas DC-3,HK-2494,LASER Aéreo Colombia,14.0,"Finca La Bendición, San Martín",w/o,2019,3,Medium,2.70805020110221,28266.0,424,534
+2019-03-10,Hawker Siddeley HS-125-600A,fake reg.,private,1.0,"near San Pedro Peralta, Chetumal, Quintana Roo",w/o,2019,3,Low,0.6931471805599453,2019.0,499,1032
+2019-03-10,Boeing 737 MAX 8,ET-AVJ,Ethiopian Airlines,157.0,50 km ESE of Addis Ababa-Bole Airport (ADD),w/o,2019,3,High,5.062595033026967,316983.0,131,334
+2019-03-18,IAI 1124 Westwind,N4MH,Sundance Airport FBO LLC,2.0,"Oklahoma City-Sundance Airport, OK (HSD)",w/o,2019,3,Low,1.0986122886681098,4038.0,503,862
+2019-03-23,Beechcraft B200 Super King Air,A2-MBM,Major Blue Air,1.0,Matsieng Aerodrome,w/o,2019,3,Low,0.6931471805599453,2019.0,116,576
+2019-04-13,Rockwell Sabreliner 65,N265DS,Classic Aviation,3.0,"near New Albany, MS",w/o,2019,4,Low,1.3862943611198906,6057.0,564,257
+2019-04-16,Pilatus Britten-Norman BN-2B-27 Islander,CC-CYR,Archipiélagos Servicios Aéreos,6.0,"0,4 km W of Puerto Montt-Marcel Marchant Airport (SCPF)",w/o,2019,4,Medium,1.9459101490553132,12114.0,556,140
+2019-05-05,Canadair CL-600-2B16 Challenger 601-3A,N601VH,Compañia de Aviación y Logística Empresarial,13.0,257 km NW of Monclova,w/o,2019,5,Medium,2.6390573296152584,26247.0,348,263
+2019-05-05,Sukhoi Superjet 100-95B,RA-89098,Aeroflot Russian Airlines,41.0,Moskva-Sheremetyevo Airport (SVO),w/o,2019,5,Medium,3.7376696182833684,82779.0,579,32
+2019-05-22,Cessna S550 Citation S/II,N311G,private,2.0,"near Indianapolis Regional Airport, IN (KMQJ)",w/o,2019,5,Low,1.0986122886681098,4038.0,397,1032
+2019-05-24,Cessna 560 Citation Encore,N832R,Jet Sales LLC,1.0,"500 km E off Fort Lauderdale, Florida, USA",w/o,2019,5,Low,0.6931471805599453,2019.0,381,491
+2019-06-03,Antonov An-32,K2752,Indian Air Force - IAF,13.0,16 km N of Lipo,w/o,2019,6,Medium,2.6390573296152584,26247.0,85,461
+2019-06-20,Antonov An-2R,UP-A0116,Navigator,1.0,"10 km from Rodina village, Tselinograd district",w/o,2019,6,Low,0.6931471805599453,2019.0,80,628
+2019-06-27,Antonov An-24RV,RA-47366,Angara Airlines,2.0,Nizhneangarsk Airport (UIUN),w/o,2019,6,Low,1.0986122886681098,4038.0,70,136
+2019-06-30,Beechcraft B300 King Air 350i,N534FF,EE Operations LLC,10.0,"Dallas-Addison Airport, TX (ADS/KADS)",w/o,2019,6,Medium,2.3978952727983707,20190.0,122,309
+2019-07-25,Ilyushin Il-76TD,UR-CMC,Europe Air,1.0,Al Jufra Airbase,w/o,2019,7,Low,0.6931471805599453,2019.0,515,336
+2019-07-26,Cessna 208 Caravan 675,C-GURL,Seair Seaplanes,4.0,"Addenbroke Island, BC",w/o,2019,7,Low,1.6094379124341003,8076.0,353,783
+2019-08-04,Antonov An-2,RT-15-305,DOSAAF Tajikistan,1.0,near Fakhrabad,w/o,2019,8,Low,0.6931471805599453,2019.0,66,289
+2019-08-06,Cessna 510 Citation Mustang,CC-ANR,private,1.0,"0,4 km N of Los Ángeles-María Dolores Airport (LSQ)",w/o,2019,8,Low,0.6931471805599453,2019.0,365,1032
+2019-08-06,Cessna 208B Supervan 900,C-FSKF,Alkan Air,2.0,"46 km ENE of Mayo Airport, YT (YMA)",w/o,2019,8,Low,1.0986122886681098,4038.0,362,109
+2019-08-30,Antonov An-2R,RA-33061,private,2.0,Lake Syuryun-Kyuel area,w/o,2019,8,Low,1.0986122886681098,4038.0,80,1032
+2019-09-01,Beechcraft B300 King Air 350,RP-C2296,Lionair Inc.,9.0,"Pansol, Calamba, Laguna",w/o,2019,9,Medium,2.302585092994046,18171.0,120,559
+2019-09-02,British Aerospace BAe-125-700A,XB-PTW,private,2.0,near Nueva Cajolá,w/o,2019,9,Low,1.0986122886681098,4038.0,325,1032
+2019-09-11,Cessna 208 Supervan 900,D-FIDI,GoJump,1.0,near Gransee Airfield,w/o,2019,9,Low,0.6931471805599453,2019.0,356,411
+2019-09-11,Convair CV-440,N24DR,Ferreteria e Implementos San Francisco,2.0,"1 km ENE of Toledo-Express Airport, OH (TOL)",w/o,2019,9,Low,1.0986122886681098,4038.0,404,358
+2019-09-18,Viking Air DHC-6 Twin Otter 400,PK-CDC,"Rimbun Air, opb Carpediem Aviation",4.0,"10 km from Kampung Mamontoga, Hoeya District, Mimika Regency",w/o,2019,9,Low,1.6094379124341003,8076.0,586,731
+2019-09-23,Cessna 208B Grand Caravan EX,5H-AAM,Auric Air,2.0,Seronera Airstrip (SEU/HTSN),w/o,2019,9,Low,1.0986122886681098,4038.0,359,155
+2019-09-24,Cessna 208 Caravan,1917,Department of Royal Rainmaking and Agricultural Aviation,2.0,Village no.9 Lum Sum Sai Yok District Kanchanaburi Province,w/o,2019,9,Low,1.0986122886681098,4038.0,352,301
+2019-10-02,Boeing B-17G Flying Fortress,N93012,The Collings Foundation,7.0,"Windsor Locks-Bradley International Airport, CT (BDL)",w/o,2019,10,Medium,2.0794415416798357,14133.0,288,910
+2019-10-04,Antonov An-12BK,UR-CAH,Ukraine Air Alliance,5.0,"1,1 km SE of Lviv-Danylo Halytskyi International Airport (LWO)",sub,2019,10,Low,1.791759469228055,10095.0,64,951
+2019-10-10,Antonov An-72,EK-72903,Air Force of the Democratic Republic of the Congo,8.0,near Kole,w/o,2019,10,Medium,2.1972245773362196,16152.0,89,70
+2019-10-17,Saab 2000,N686PA,PenAir - Peninsula Airways,1.0,"Unalaska-Tom Madsen Airport, AK (DUT)",sub,2019,10,Low,0.6931471805599453,2019.0,566,678
+2019-10-26,de Havilland Canada DHC-3T/M601 Turbine Otter,C-GBTU,Blue Water Aviation Services,3.0,"Family Lake, Little Grand Rapids First Nation, MB",w/o,2019,10,Low,1.3862943611198906,6057.0,593,204
+2019-11-14,Cessna 550 Citation II,PT-LTJ,José João Abdalla Filho,5.0,"Maraú-Barra Grande Airport, BA (SIRI)",w/o,2019,11,Low,1.791759469228055,10095.0,379,503
+2019-12-04,Beechcraft 200 Super King Air,,private,2.0,"Sayaxché, Petén",w/o,2019,12,Low,1.0986122886681098,4038.0,105,1032
+2019-12-09,Lockheed C-130H Hercules,990,Fuerza Aérea de Chile,38.0,520 km NW off King George Island,w/o,2019,12,Medium,3.6635616461296463,76722.0,540,390
+2019-12-09,Cessna 208B Super Cargomaster,N4602B,Martinaire,1.0,"ca 11 km NE of Victoria Regional Airport, TX (VCT)",w/o,2019,12,Low,0.6931471805599453,2019.0,361,589
+2019-12-19,Beechcraft A100 King Air,YV1104,Representaciones Aero3,9.0,near Charallave-Óscar Machado Zuloaga Airport,w/o,2019,12,Medium,2.302585092994046,18171.0,114,727
+2019-12-24,Cessna 208B Grand Caravan,XA-TWN,Calafia Airlines,2.0,near Tastiota,w/o,2019,12,Low,1.0986122886681098,4038.0,358,229
+2019-12-27,Fokker 100,UP-F1007,Bek Air,12.0,near Almaty Airport (ALA),w/o,2019,12,Medium,2.5649493574615367,24228.0,465,193
+2020-01-02,Antonov An-12A,-,Al Quwwat al-Jawwiya As-Sudaniya (Sudanese Air Force),18.0,5 km from Geneina Airport (EGN),w/o,2020,1,Medium,2.9444389791664403,36360.0,63,103
+2020-01-03,Harbin Y-12-II,SCL-857,Sri Lanka Air Force,4.0,"Haputale, Badulla",w/o,2020,1,Low,1.6094379124341003,8080.0,488,844
+2020-01-05,Beechcraft B300 King Air 350,,L3 Technologies,2.0,Manda Bay-Camp Simba Air Base,w/o,2020,1,Low,1.0986122886681098,4040.0,120,532
+2020-01-08,Boeing 737-8KV (WL),UR-PSR,Ukraine International Airlines,176.0,near Sabashahr,w/o,2020,1,High,5.176149732573829,355520.0,208,953
+2020-01-23,Cessna S550 Citation S/II,ZS-CAR,South African Civil Aviation Authority,3.0,5 km NW of Friemersheim,w/o,2020,1,Low,1.3862943611198906,6060.0,397,832
+2020-01-23,Lockheed EC-130Q Hercules,N134CG,Coulson Aviation,3.0,"near Cooma, NSW",w/o,2020,1,Low,1.3862943611198906,6060.0,544,278
+2020-01-27,Bombardier E-11A (Global Express),9358-11-01 00:00:00,US Air Force (USAF),2.0,39 km NNW of Sharana FOB,w/o,2020,1,Low,1.0986122886681098,4040.0,315,941
+2020-02-05,Boeing 737-86J (WL),TC-IZK,Pegasus Airlines,3.0,Istanbul-Sabiha Gökçen International Airport (SAW),w/o,2020,2,Low,1.3862943611198906,6060.0,184,676
+2020-02-08,Cessna 501 Citation I/SP,N501RG,Remonia Air,4.0,"near Fairmount, GA",w/o,2020,2,Low,1.6094379124341003,8080.0,364,725
+2020-02-20,Beechcraft B200 King Air,N860J,"Lauren Engineers & Constructors, Inc.",3.0,"near Lake Coleman, TX",w/o,2020,2,Low,1.3862943611198906,6060.0,115,546
+2020-03-12,Beechcraft 200 Super King Air,HK-5075,private,2.0,"Claura Arriba, Iriona, Colón",w/o,2020,3,Low,1.0986122886681098,4040.0,105,1032
+2020-03-13,Cessna 525 CitationJet,YV3452,Servicios 5250084,2.0,Porlamar-del Caribe Santiago Mariño International Airport (PMV),w/o,2020,3,Low,1.0986122886681098,4040.0,369,787
+2020-03-17,Cessna 208B Super Cargomaster,N274PM,Planemasters,1.0,"NW of La Crosse, Rush County, KS",w/o,2020,3,Low,0.6931471805599453,2020.0,361,689
+2020-03-29,IAI 1124A Westwind II,RP-C5880,Lionair Inc.,8.0,Manila-Ninoy Aquino International Airport (MNL),w/o,2020,3,Medium,2.1972245773362196,16160.0,504,559
+2020-04-19,British Aerospace BAe-125-700A,N700NW,private,2.0,"near Las Cruces, Petén",w/o,2020,4,Low,1.0986122886681098,4040.0,325,1032
+2020-05-04,Embraer EMB-120RT Brasilia,5Y-AXO,African Express Airways,6.0,near Bardale Airstrip,w/o,2020,5,Medium,1.9459101490553132,12120.0,436,43
+2020-05-05,Learjet 35A,LV-BXU,MD Fly,3.0,"near Esquel Airport, CB (EQS)",w/o,2020,5,Low,1.3862943611198906,6060.0,522,570
+2020-06-15,Grumman G-1159 Gulfstream II,N27SL,private,1.0,"Machiques de Perijá, Zulia",w/o,2020,6,Low,0.6931471805599453,2020.0,470,1032
+2020-07-13,Antonov An-2R,RA-40851,Zeus-Avia,2.0,"0,4 km SE of Kistenevo, Bolsheboldinsky district, Nizhny Novgorod region",w/o,2020,7,Low,1.0986122886681098,4040.0,80,1027
+2020-07-15,Beechcraft B300 King Air 350i,EM-809,Turkish Police,7.0,30 km SW of Van-Ferit Melen Airport (VAN),w/o,2020,7,Medium,2.0794415416798357,14140.0,122,937
+2020-07-19,Antonov An-2R,RA-71276,Phoenix,6.0,"30 km W of Tagarkhay, Buryatia region",w/o,2020,7,Medium,1.9459101490553132,12120.0,80,682
+2020-08-07,Boeing 737-8HG (WL),VT-AXH,Air India Express,21.0,Kozhikode-Calicut Airport (CCJ),w/o,2020,8,Medium,3.091042453358316,42420.0,203,73
+2020-08-08,Canadair CL-215-1A10,EC-HET,"Aut. Nacional de Emergência e Proteção Civil, opb Babcock",1.0,Lobios,w/o,2020,8,Low,0.6931471805599453,2020.0,342,157
+2020-08-10,Rockwell Sabreliner 75A,N400RS,private,2.0,W off Paraguaná,w/o,2020,8,Low,1.0986122886681098,4040.0,565,1032
+2020-08-13,Let L-410UVP-E3,9S-GEN,Doren Air Congo,4.0,28 km from Bukavu-Kavumu Airport (BKY),w/o,2020,8,Low,1.6094379124341003,8080.0,536,305
+2020-08-20,Beechcraft 200 Super King Air,N198DM,Bomac Air,1.0,"Chicago/Rockford International Airport, IL (RFD/KRFD)",w/o,2020,8,Low,0.6931471805599453,2020.0,105,208
+2020-08-22,Antonov An-26B,EX-126,"South West Aviation, lsf Sky Way Air",9.0,ca 4 km NW of Juba Airport (JUB),w/o,2020,8,Medium,2.302585092994046,18180.0,74,836
+2020-09-23,British Aerospace BAe-125-800A,XB-PYZ,private,4.0,"Alta Verapaz, Santa Marta Salina",w/o,2020,9,Low,1.6094379124341003,8080.0,326,1032
+2020-09-25,Antonov An-26Sh,76 yellow,Ukraine Air Force,26.0,"1,1 km N of Chuhuiv Air Base",w/o,2020,9,Medium,3.295836866004329,52520.0,77,952
+2020-10-29,Gulfstream American G-1159A Gulfstream III,N461AR ?,private,3.0,Laguna del Tigre,w/o,2020,10,Low,1.3862943611198906,6060.0,476,1032
+2020-10-31,Cessna AC-208B Combat Caravan,YI-118,Al Quwwat al Jawwiya al Iraqiya (Iraqi Air Force),2.0,near Balad,w/o,2020,10,Low,1.0986122886681098,4040.0,395,102
+2020-11-09,Rockwell Sabreliner 65,XA-VD.,private,1.0,"El Chico, Champerico, Retalhuleu",w/o,2020,11,Low,0.6931471805599453,2020.0,564,1032
+2020-12-09,Antonov An-2R,UR-33642,private,1.0,"near Zolota Sloboda, Kozova Raion, Ternopil Oblast",w/o,2020,12,Low,0.6931471805599453,2020.0,80,1032
+2020-12-19,British Aerospace BAe-125-700A,(N326TD),private,1.0,Parque Nacional Sierra de Lacandon,w/o,2020,12,Low,0.6931471805599453,2020.0,325,1032
+2021-01-09,Cessna 560 Citation V,N3RB,SX Transport LLC,1.0,"23 km SE of Pine Grove, OR",w/o,2021,1,Low,0.6931471805599453,2021.0,383,769
+2021-01-09,Boeing 737-524 (WL),PK-CLC,Sriwijaya Air,62.0,19 km NE of Jakarta-Soekarno-Hatta International Airport (CGK),w/o,2021,1,High,4.143134726391533,125302.0,160,845
+2021-01-12,Harbin Y-12-II,,Kenya Air Force - KAF,4.0,ca 10 km N of Voi,w/o,2021,1,Low,1.6094379124341003,8084.0,488,522
+2021-02-21,Learjet 45XR,3912,Fuerza Aérea Mexicana,6.0,near Xalapa Airport (JAL),w/o,2021,2,Medium,1.9459101490553132,12126.0,526,386
+2021-02-21,Beechcraft B300 King Air 350,NAF201,Nigerian Air Force - NAF,7.0,NE of Abuja-Nnamdi Azikiwe International Airport (ABV),w/o,2021,2,Medium,2.0794415416798357,14147.0,120,636
+2021-03-01,Beechcraft B300 King Air 350i,B-10GD,Beidahuang General Aviation,5.0,"Ji'an County, Ji'an, Jiangxi Province",w/o,2021,3,Low,1.791759469228055,10105.0,122,192
+2021-03-02,Let L-410UVP-E,(HK-4274),South Sudan Supreme Airlines,10.0,Pieri,w/o,2021,3,Medium,2.3978952727983707,20210.0,534,834
+2021-03-13,Antonov An-26,02 white,Kazakhstan Border Guards,4.0,Almaty Airport (ALA),w/o,2021,3,Low,1.6094379124341003,8084.0,71,520
+2021-03-20,Cessna 208B Grand Caravan,5Y-JKN,Aeronav Air Services,2.0,"3,5 km SW of Marsabit Airport (RBT)",w/o,2021,3,Low,1.0986122886681098,4042.0,358,35
+2021-04-20,Learjet 35A,PR-MLA,Eletric Power Construção,1.0,"Belo Horizonte/Pampulha - Carlos Drummond de Andrade Airport, MG (PLU)",w/o,2021,4,Low,0.6931471805599453,2021.0,522,323
+2021-05-21,Beechcraft B300 King Air 350i,NAF203,Nigerian Air Force - NAF,11.0,near Kaduna Airport (KAD),w/o,2021,5,Medium,2.4849066497880004,22231.0,122,636
+2021-05-29,Cessna 501 Citation I/SP,N66BK,JL&GL Productions LP,7.0,"near Smyrna Airport, TN (MQY)",w/o,2021,5,Medium,2.0794415416798357,14147.0,364,477
+2021-06-10,Beechcraft 1900D,4610,Tatmadaw Lei (Myanmar Air Force),12.0,near Pyin Oo Lwin,w/o,2021,6,Medium,2.5649493574615367,24252.0,103,901
+2021-06-16,Let L-410UVP-E,9S-GRJ,Kin Avia,3.0,near Bukavu-Kavumu Airport (BKY),w/o,2021,6,Low,1.3862943611198906,6063.0,534,526
+2021-06-19,Let L-410UVP-E,RF-94603,DOSAAF,5.0,near Tanay Airfield,w/o,2021,6,Low,1.791759469228055,10105.0,534,287
+2021-07-05,IAI 1124A Westwind II,N790JR,Transenergie Inc,2.0,near Treasure Cay Airport (TCB),w/o,2021,7,Low,1.0986122886681098,4042.0,504,924
+2021-07-06,Antonov An-26B-100,RA-26085,Kamchatka Aviation Enterprise,28.0,"3,8 km NW of Palana Airport",w/o,2021,7,Medium,3.367295829986474,56588.0,75,516
+2021-07-08,Douglas DC-3C,HK-2820,ALIANSA Colombia,3.0,"13,5 km N of Villavicencio-La Vanguardia Airport (VVC)",w/o,2021,7,Low,1.3862943611198906,6063.0,425,13
+2021-07-26,Bombardier CL-600-2B16 Challenger 605,N605TR,Aeolus Air Charter,6.0,"Truckee Airport, CA (TKF)",w/o,2021,7,Medium,1.9459101490553132,12126.0,300,22
+2021-07-26,Cessna 208 Supervan 900,D-FLEC,Skydive Binz,1.0,S off Norderney Airfield (NRD),w/o,2021,7,Low,0.6931471805599453,2021.0,356,810
+2021-08-14,Beriev Be-200ChS,RF-88450,Russian Navy,8.0,near Kahramanmaras,w/o,2021,8,Medium,2.1972245773362196,16168.0,126,747
+2021-08-17,Ilyushin Il-112V,41400,United Aircraft Corporation,3.0,near Kubinka AFB,w/o,2021,8,Low,1.3862943611198906,6063.0,509,956
+2021-09-02,Cessna 560XLS+ Citation XLS+,N560AR,Brook Haven Properties LLC,4.0,"0,4 km N of Plainville-Robertson Airport, CT",w/o,2021,9,Low,1.6094379124341003,8084.0,388,215
+2021-09-12,Let L-410UVP-E20,RA-67042,"Aeroservice, opf SiLA - Siberian Light Aviation",4.0,3 km N of Kazachinskoye Airport,w/o,2021,9,Low,1.6094379124341003,8084.0,535,39
+2021-09-14,Beechcraft B200GT King Air 250,PS-CSM,CSM Agropecuária,7.0,"1,5 km N of Piracicaba Airport, SP (QHB)",w/o,2021,9,Medium,2.0794415416798357,14147.0,118,226
+2021-09-15,de Havilland Canada DHC-6 Twin Otter 300,PK-OTW,Rimbun Air,3.0,"3,4 km from Bilogai/Sugapa Airport (ZGP)",w/o,2021,9,Low,1.3862943611198906,6063.0,599,730
+2021-09-22,Antonov An-26KPA,RA-26673,LPS Flight Checks & Systems,6.0,40 km SW of Khabarovsk,w/o,2021,9,Medium,1.9459101490553132,12126.0,76,540
+2021-10-05,Dassault Falcon 20C,N283SA,Sierra West Airlines,2.0,"1,3 km W of Thomson-McDuffie County Airport, GA",w/o,2021,10,Low,1.0986122886681098,4042.0,409,789
+2021-10-10,Let L-410UVP-E3,RF-94591,DOSAAF,16.0,"1,7 km E of Menzelinsk Airport",w/o,2021,10,Medium,2.833213344056216,32336.0,536,287
+2021-10-25,Cessna 208 Caravan I,PK-SNN,Smart Cakrawala Aviation,1.0,Ilaga Airport (ILA),w/o,2021,10,Low,0.6931471805599453,2021.0,354,827
+2021-11-02,Antonov An-26,TR-NGT,"Optimum Aviation, opf Euro Airlines",5.0,"2,5 km N of Juba Airport (JUB)",w/o,2021,11,Low,1.791759469228055,10105.0,71,656
+2021-11-03,Antonov An-12BK,EW-518TI,Grodno Aircompany,9.0,3 km SE of Irkutsk Airport (IKT),w/o,2021,11,Medium,2.302585092994046,18189.0,64,425
+2021-11-13,Britten-Norman BN-2A-6 Islander,N866JA,Island Airways,4.0,"0,1 km S of Beaver Island-Welke Airport, MI",w/o,2021,11,Low,1.6094379124341003,8084.0,335,474
+2021-12-10,Swearingen SA-226AT Merlin IV,N54GP,Castle Aviation,1.0,"0,6 km SW of Manchester-Boston Regional Airport, NH (MHT/KMHT)",w/o,2021,12,Low,0.6931471805599453,2021.0,581,241
+2021-12-15,Gulfstream G-IVSP,HI1050,Helidosa Aviation Group,9.0,Santo Domingo-Las Américas International Airport (SDQ),w/o,2021,12,Medium,2.302585092994046,18189.0,479,437
+2021-12-23,Shorts 360-300,9S-GPS,Malu Aviation,5.0,"14,8 km NW of Shabunda",w/o,2021,12,Low,1.791759469228055,10105.0,575,580
+2021-12-27,Learjet 35A,N880Z,Aeromedevac Air Ambulance,4.0,"El Cajon, San Diego",w/o,2021,12,Low,1.6094379124341003,8084.0,522,33
+2022-02-11,Antonov An-2R,RA-33599,Kamchatsky Krechet,2.0,"1 km SW of Koryaki, Yelizovsky district, Kamchatka",w/o,2022,2,Low,1.0986122886681098,4044.0,80,517
+2022-02-24,Antonov An-26,59 blue,Ukraine Air Force,5.0,ca 2 km N of Zhukivtsi,w/o,2022,2,Low,1.791759469228055,10110.0,71,952
+2022-02-26,Cessna 208B Grand Caravan,5H-MZA,AB Aviation,14.0,"2,5 km NW off Mohéli-Bandar es Eslam Airport (NWA)",w/o,2022,2,Medium,2.70805020110221,28308.0,358,6
+2022-03-01,Shaanxi Y-8Q,,China Naval Air Force - Unit 92967,11.0,"off Sanya, Hainan Province",w/o,2022,3,Medium,2.4849066497880004,22242.0,571,252
+2022-03-21,Boeing 737-89P (WL),B-1791,China Eastern Airlines,132.0,"Teng County, Wuzhou, Guangxi Zhuang Autonomous Region",w/o,2022,3,High,4.890349128221754,266904.0,190,251
+2022-03-30,Cessna 208 Caravan I,D-FLIC,"Skydive Costa d'Argento, lsf Gladwings",1.0,Säntis Mountain,w/o,2022,3,Low,0.6931471805599453,2022.0,354,812
+2022-04-13,Cessna 208B Grand Caravan,N928JP,Gem Air,1.0,"0,7 km NE of Burley Municipal Airport, ID (BYI)",w/o,2022,4,Low,0.6931471805599453,2022.0,358,405
+2022-04-22,Antonov An-26B-100,UR-UZB,Constanta Airline,1.0,Mykhailivka,w/o,2022,4,Low,0.6931471805599453,2022.0,75,271
+2022-05-11,Viking Air DHC-6 Twin Otter 400,TJ-TIM,Caverton Helicopters (Cameroun) Ltd.,11.0,near Nanga Eboko,w/o,2022,5,Medium,2.4849066497880004,22242.0,586,243
+2022-05-11,Cessna 208 Caravan I,PT-OQR,"LBK Serviço Aéreo Especializado, opf Skydive4Fun",2.0,"Boituva, SP",sub,2022,5,Low,1.0986122886681098,4044.0,354,538
+2022-05-29,de Havilland Canada DHC-6 Twin Otter 300,9N-AET,Tara Air,22.0,Sanosware,w/o,2022,5,Medium,3.1354942159291497,44484.0,599,896
+2022-06-03,Cessna 208B Supervan 900,N7581F,GoJump Oceanside,1.0,"0,5 km E of Oceanside Municipal Airport, CA (OCN/KOKB)",sub,2022,6,Low,0.6931471805599453,2022.0,362,412
+2022-06-21,Antonov An-2R,RA-17742,Techservice,2.0,"46 km SE of Sebyan-Kyuel, Kobyaysky District",w/o,2022,6,Low,1.0986122886681098,4044.0,80,902
+2022-06-22,Learjet 55C,YV3304,Inversiones LJ145,6.0,7 km SSE of Charallave-Óscar Machado Zuloaga Airport,w/o,2022,6,Medium,1.9459101490553132,12132.0,528,470
+2022-06-24,Ilyushin Il-76MD,RF-78778,Russian Air Force,5.0,5 km ESE of Ryazan-Dyagilevo Air Base,w/o,2022,6,Low,1.791759469228055,10110.0,513,746
+2022-07-01,Learjet 35A,LV-BPA,Flying America SA,4.0,"Río Grande-Gobernador Ramón Trejo Noel International Airport, TF (RGA)",w/o,2022,7,Low,1.6094379124341003,8088.0,522,372
+2022-07-15,Antonov An-2R,RA-02240,private,2.0,"Prochnookopskaya, Novokubansky district, Krasnodar region",sub,2022,7,Low,1.0986122886681098,4044.0,80,1032
+2022-07-16,Antonov An-12BK,UR-CIC,Meridian,8.0,16 km W of Kavala,w/o,2022,7,Medium,2.1972245773362196,16176.0,64,599
+2022-07-29,CASA C-212 Aviocar 200,N497CA,Rampart Aviation,1.0,"Raleigh/Durham Airport, NC (RDU)",sub,2022,7,Low,0.6931471805599453,2022.0,340,719
+2022-09-03,Shorts SC.7 Skyvan 3M-400,SP-HIP,SkyForce,2.0,2 km SSW of Piotrków Trybunalski-Bujny Airport,w/o,2022,9,Low,1.0986122886681098,4044.0,578,803
+2022-09-04,de Havilland Canada DHC-3T Turbine Otter,N725TH,Friday Harbor Seaplane Tours,10.0,"3 km SW off Freeland, WA",w/o,2022,9,Medium,2.3978952727983707,20220.0,591,383
+2022-09-04,Cessna 551 Citation II/SP,OE-FGR,GG Rent,4.0,37 km NW off Ventspils (Baltic Sea),w/o,2022,9,Low,1.6094379124341003,8088.0,380,397
+2022-09-10,Antonov An-28,9S-GAX,TRACEP-Congo Aviation,3.0,13 km W of Bukavu-Kavumu Airport (BKY),w/o,2022,9,Low,1.3862943611198906,6066.0,78,888
+2022-09-10,Cessna 208B Grand Caravan,PT-MES,Piquiatuba Táxi Aéreo,1.0,"near Porto Trombetas, PA",w/o,2022,9,Low,0.6931471805599453,2022.0,358,688
+2022-09-20,British Aerospace 3201 Jetstream 32EP,OB-2152,SAETA Peru,1.0,El Estrecho Airport (SPEE),sub,2022,9,Low,0.6931471805599453,2022.0,320,755
+2022-10-27,Canadair CL-215-6B11 (CL-415),I-DPCN,Vigili del Fuoco,2.0,"near Linguaglossa, Sicily",w/o,2022,10,Low,1.0986122886681098,4044.0,343,980
+2022-11-03,Let L-410UVP-E20,9S-GPK,Goma Express,3.0,c 115 km ESE of Kasese,w/o,2022,11,Low,1.3862943611198906,6066.0,535,417
+2022-11-06,Cessna 208B Grand Caravan,AMB 0956,Aviación Militar Bolivariana,5.0,3 km from Puerto Ayacucho Airport (PYH),w/o,2022,11,Low,1.791759469228055,10110.0,358,161
+2022-11-06,ATR 42-500,5H-PWF,Precision Air,19.0,off Bukoba Airport (BKZ),sub,2022,11,Medium,2.995732273553991,38418.0,2,693
+2022-11-18,Cessna 208B Grand Caravan EX,N2069B,Raisbeck Engineering,4.0,"near Snohomish, WA",w/o,2022,11,Low,1.6094379124341003,8088.0,359,718
+2022-12-30,Canadair CL-600S Challenger 600,XB-SGV,private,2.0,near Venado,w/o,2022,12,Low,1.0986122886681098,4044.0,350,1032
+2023-01-02,Embraer EMB-505 Phenom 300,N555NR,Eagle Jet 300 LLC,1.0,"Provo Airport, UT (PVU)",w/o,2023,1,Low,0.6931471805599453,2023.0,443,316
+2023-01-09,Antonov An-2R,RA-71165,Naryan-Mar Air Enterprise,2.0,10 km SW of Karatayka,w/o,2023,1,Low,1.0986122886681098,4046.0,80,625
+2023-01-15,ATR 72-500 (72-212A),9N-ANC,Yeti Airlines,72.0,2 km WNW of Pokhara International Airport (VNPR),w/o,2023,1,High,4.290459441148391,145656.0,7,1024
+2023-02-02,Cessna 208B Grand Caravan,5Y-BMZ,Unknown,1.0,Nasir Airport (HSNA),w/o,2023,2,Low,0.6931471805599453,2023.0,358,970
+2023-02-22,Beechcraft B200 Super King Air,N55PC,CTEH,5.0,"1,5 km S of Little Rock-Bill and Hillary Clinton National Airport, AR (LIT)",w/o,2023,2,Low,1.791759469228055,10115.0,116,227
+2023-02-28,Cessna 208B Grand Caravan,C-GMVB,"Wilderness North Air, dba ZAM Air Service",2.0,"57 km NNW of Nakina, ON",w/o,2023,2,Low,1.0986122886681098,4046.0,358,1009
+2023-03-03,Bombardier BD-100-1A10 Challenger 300,N300ER,Conexon LLC opf AirShare,1.0,"near Windsor Locks, CT",min,2023,3,Low,0.6931471805599453,2023.0,295,266
+2023-05-10,Learjet 36A,N56PA,Phoenix Air,3.0,"1,7 km SW off San Clemente Island, CA",w/o,2023,5,Low,1.3862943611198906,6069.0,524,683
+2023-05-15,Learjet 35A,D-CGFQ,GFD Aviation,2.0,Hohn Air Base (ETNH),w/o,2023,5,Low,1.0986122886681098,4046.0,522,396
+2023-05-20,Viking Air DHC-6 Twin Otter 400,N153QS,Seafly LLC,2.0,"54 km W off Half Moon Bay Airport, CA (HAF)",w/o,2023,5,Low,1.0986122886681098,4046.0,586,782
+2023-06-04,Cessna 560 Citation V,N611VG,Encore Motors of Melbourne Inc,4.0,"near Montebello, VA",w/o,2023,6,Low,1.6094379124341003,8092.0,383,330
+2023-06-23,Cessna 208 Caravan 675,PK-SMW,SAM Air,6.0,12 km S of Elelim,w/o,2023,6,Medium,1.9459101490553132,12138.0,353,757
+2023-07-08,Cessna 550 Citation II,N819KR,Prestige Worldwide Flights LLC,6.0,"0,2 km N of Murrieta/Temecula-French Valley Airport, CA (RBK)",w/o,2023,7,Medium,1.9459101490553132,12138.0,379,694
+2023-07-08,Cessna 550 Citation II,N819KR,Prestige Worldwide Flights LLC,6.0,"near French Valley Airport (F70), Murrieta, CA",w/o,2023,7,Medium,1.9459101490553132,12138.0,379,694
+2023-07-23,Antonov An-26?,,,9.0,Port Sudan Airport (PZU),w/o,2023,7,Medium,2.302585092994046,18207.0,73,1034
+2023-07-25,Canadair CL-215-1A10,1055,Elleniki Polemikí Aeroporía,2.0,near Platanistos,w/o,2023,7,Low,1.0986122886681098,4046.0,342,326
+2023-07-28,Cessna 650 Citation VII,XB-VFJ,Unknown,3.0,off Veracruz,w/o,2023,7,Low,1.3862943611198906,6069.0,390,970
+2023-08-14,Boeing 787-9 Dreamliner,CC-BGI,LATAM Airlines Chile,1.0,"N of Panama, over Caribbean Sea",non,2023,8,Low,0.6931471805599453,2023.0,287,536
+2023-08-22,Beechcraft C99 Commuter,N55RP,Wiggins Airways,2.0,"near Litchfield, ME",w/o,2023,8,Low,1.0986122886681098,4046.0,124,1008
+2023-08-23,Embraer EMB-135BJ Legacy 600,RA-02795,"MNT-Aero, opf Wagner Group",10.0,"near Kuzhenkino, Tver Region",w/o,2023,8,Medium,2.3978952727983707,20230.0,437,572
+2023-09-16,Embraer EMB-110P1 Bandeirante,PT-SOG,Manaus Aerotaxi,14.0,"Barcelos Airport, AM (BAZ/SWBC)",w/o,2023,9,Medium,2.70805020110221,28322.0,431,581
+2023-09-23,Ilyushin Il-76TD,TZ-98T,Malian Air Force,2.0,Gao International Airport (GAQ/GAGO),w/o,2023,9,Low,1.0986122886681098,4046.0,515,578
+2023-10-15,Cessna 208 Caravan I,F-HSLE,Skydive Center à Tallard,1.0,near Gap-Tallard Airfield (GAT/LFNA),w/o,2023,10,Low,0.6931471805599453,2023.0,354,811
+2023-10-16,Cessna 208B Grand Caravan,V3-HIN,Maya Island Air,2.0,0.5 nm N of Placencia Airport (PLJ),w/o,2023,10,Low,1.0986122886681098,4046.0,358,593
+2023-10-29,Cessna 208B Grand Caravan,PT-MEE,ART Táxi Aéreo Ltda,12.0,"near Rio Branco–Plácido de Castro Intl. Airport (RBR), AC",w/o,2023,10,Medium,2.5649493574615367,24276.0,358,14
+2023-11-01,Learjet 35A,XA-IRE,Jet Rescue Air Ambulance,4.0,Cuernavaca Airport (CVJ/MMCB),w/o,2023,11,Low,1.6094379124341003,8092.0,522,490
+2024-12-29,Boeing 737-8AS (WL),HL8088,Jeju Air,179.0,Muan International Airport (MWX/RKJB),w/o,2024,12,High,5.19295685089021,362296.0,193,486
+2024-12-25,Embraer ERJ-190AR,4K-AZ65,Azerbaijan Airlines,38.0,5 km NW of Aktau Airport (SCO/UATE),w/o,2024,12,Medium,3.6635616461296463,76912.0,456,172
+2024-12-23,Airbus A220-300,HB-JCD,Swiss International Air Lines,1.0,NE of Graz,min,2024,12,Low,0.6931471805599453,2024.0,12,874
+2024-12-22,Britten-Norman BN-2B-26 Islander,P2-SAM,North Coast Aviation,5.0,"5.7 nm ENE of Sapmanga, Kabwum District, Morobe Province",w/o,2024,12,Low,1.791759469228055,10120.0,339,642
+2024-12-18,Bombardier BD-100-1A10 Challenger 300,LV-GOK,"New Lines, S.A.",2.0,"near San Fernando Airport (SADF), San Fernando, BA",w/o,2024,12,Low,1.0986122886681098,4048.0,295,634
+2024-12-17,Cessna 208B Grand Caravan,N689KA,Kamaka Air LLC,2.0,"near Daniel K. Inouye International Airport (HNL/PHNL), Honolulu, HI",w/o,2024,12,Low,1.0986122886681098,4048.0,358,515
+2024-11-25,Boeing 737-476 (SF),EC-MFE,"Swiftair, opf DHL Aviation",1.0,"c. 1,3 km N of Vilnius International Airport (VNO/EYVI)",w/o,2024,11,Low,0.6931471805599453,2024.0,153,872
+2024-10-29,Airbus A330-343,PK-LEH,"Flynas, opb Lion Air",1.0,Madinah-Mohammad Bin Abdulaziz Airport (MED/OEMA),non,2024,10,Low,0.6931471805599453,2024.0,52,374
+2024-10-21,Ilyushin Il-76T,ST-JAN,Sudan Government/Air Force (unconfirmed),5.0,"near Al Mahla, North Darfur",w/o,2024,10,Low,1.791759469228055,10120.0,514,858
+2024-10-20,de Havilland Canada DHC-6 Twin Otter 300,PK-SMH,SAM Air,4.0,"Gorontalo Province, Sulawesi Island",w/o,2024,10,Low,1.6094379124341003,8096.0,599,757
+2024-10-13,Antonov An-3T,RA-05884,Borus Aircompany,1.0,"near Olyokminsk Airport (OLZ/UEMO), Republic of Sakha (Yakutia)",w/o,2024,10,Low,0.6931471805599453,2024.0,88,210
+2024-10-07,Beechcraft C99 Commuter,N130GP,Ameriflight,1.0,"near Norfolk Regional/Karl Stefan Memorial Field (KOFK), Norfolk, NE",w/o,2024,10,Low,0.6931471805599453,2024.0,124,129
+2024-08-22,Cessna 208B Grand Caravan,HS-SKR,Thai Flying Service Co Ltd,9.0,"Wat Khao Din, Bang Pakong District, Chachoengsao Province",w/o,2024,8,Medium,2.302585092994046,18216.0,358,908
+2024-08-20,Cessna 550 Citation II,N689VP,N689VP LLC,2.0,"Odessa-Schlemeyer Field (ODO/KODO), Odessa, TX",w/o,2024,8,Low,1.0986122886681098,4048.0,379,621
+2024-08-09,ATR 72-500 (72-212A),PS-VPB,Voepass Linhas Aéreas,62.0,"near Vinhedo, SP",w/o,2024,8,High,4.143134726391533,125488.0,7,987
+2024-07-24,Bombardier CRJ-200ER,9N-AME,Saurya Airlines,18.0,Kathmandu-Tribhuvan Airport (KTM/VNKT),w/o,2024,7,Medium,2.9444389791664403,36432.0,303,777
+2024-07-23,Learjet 35,PP-ERR,Private,2.0,"near Matupá Airport, MT (MBK/SWXM)",w/o,2024,7,Low,1.0986122886681098,4048.0,521,698
+2024-07-20,Cessna 208B Grand Caravan,N1259K,Skydive the Falls,1.0,"Youngstown, NY",w/o,2024,7,Low,0.6931471805599453,2024.0,358,817
+2024-07-15,Britten-Norman BN-2A Islander,YJ-AT2,Air Taxi Vanuatu,1.0,SE of Port Vila-Bauerfield Airport (VLI),w/o,2024,7,Low,0.6931471805599453,2024.0,331,88
+2024-07-12,Sukhoi Superjet 100-95LR,RA-89049,Gazpromavia,3.0,"Ozyorsky District, Moskow Region",w/o,2024,7,Low,1.3862943611198906,6072.0,580,404
+2024-06-10,Dornier 228-202K,MAF-T03,Malawi Air Force (MAF),9.0,"Chikangawa Forest Reserve, Mzimba District",w/o,2024,6,Medium,2.302585092994046,18216.0,418,577
+2024-05-21,Boeing 777-312ER,9V-SWM,Singapore Airlines,1.0,"near Kanasoekone, Myaungmya District",min,2024,5,Low,0.6931471805599453,2024.0,273,795
+2024-05-09,Beechcraft B200 Super King Air,YV3296,Latino Americana de la Construcción,8.0,"Lake Maracaibo, Zulia",w/o,2024,5,Medium,2.1972245773362196,16192.0,116,545
+2024-04-23,Douglas C-54D-DC (DC-4),N3054V,Alaska Air Fuel,2.0,"near Fairbanks International Airport (FAI), Fairbanks, AK",w/o,2024,4,Low,1.0986122886681098,4048.0,422,104
+2024-03-12,Ilyushin Il-76MD,RF-76551,117 VTAP Russian Air Force,15.0,"near Ivanovo Severny Air Base, Ivanovo Oblast",w/o,2024,3,Medium,2.772588722239781,30360.0,513,0
+2024-03-10,IAI 1125 Astra SP,N1125A,SkyJet Elite,5.0,"near Ingalls Field Airport (KHSP), Hot Springs, VA",w/o,2024,3,Low,1.791759469228055,10120.0,506,805
+2024-03-06,Cessna 208B Grand Caravan ,PR-AAB,Polícia Federal Brasil,2.0,"Belo Horizonte/Pampulha - Carlos Drummond de Andrade Airport, MG (PLU)",w/o,2024,3,Low,1.0986122886681098,4048.0,360,691
+2024-03-05,Cessna 208B Grand Caravan EX,9S-EBT,AB Airlines,1.0,Katchungu-Tchambogo Airstrip,w/o,2024,3,Low,0.6931471805599453,2024.0,359,5
+2024-02-09,Bombardier CL-600-2B16 Challenger 604,N823KD,Ace Aviation Services dba Hop-A-Jet,2.0,"near Naples Airport (APF/KAPF), Naples, FL",w/o,2024,2,Low,1.0986122886681098,4048.0,299,21
+2024-02-07,Hawker 900XP,N900VA,"Clay Lacy Aviation , opb Vici Aviation LLC",2.0,"near Westwater, UT",w/o,2024,2,Low,1.0986122886681098,4048.0,495,258
+2024-01-23,BAe 3212 Jetstream 32,C-FNAA,Northwestern Air,6.0,"near Fort Smith Airport, NT (YSM/CYSM)",w/o,2024,1,Medium,1.9459101490553132,12144.0,96,647
+2024-01-20,Dassault Falcon 10,RA-09011,Athletic Group LLC,2.0,"Topkana area, Kuran wa Munjan District, Badakkhshan province",w/o,2024,1,Low,1.0986122886681098,4048.0,406,152
+2024-01-18,Fokker 50,5Y-JWG,Jetways Airlines,1.0,Ceelbarde Airstrip,w/o,2024,1,Low,0.6931471805599453,2024.0,466,500
+2024-01-14,Ilyushin Il-22M-11RT,RF-95678,Russian Air Force,1.0,near Anapa,sub,2024,1,Low,0.6931471805599453,2024.0,511,746
+2024-01-02,de Havilland Canada DHC-8-315Q MPA,JA722A,Japan Coast Guard,5.0,Tokyo-Haneda Airport (HND/RJTT),w/o,2024,1,Low,1.791759469228055,10120.0,612,484
+2025-12-23,Dassault Falcon 50,9H-DFS,Harmony Jets Malta,8.0,4 km SW of Haymana,w/o,2025,12,Medium,2.1972245773362196,16200.0,411,434
+2025-12-18,Cessna 550 Citation II,N257BW,GB Aviation Leasing LLC,7.0,"Statesville Regional Airport (SVH/KSVH), Statesville, NC",w/o,2025,12,Medium,2.0794415416798357,14175.0,379,393
+2025-12-15,Cessna 650 Citation III,XA-PRO,Jetpro SA,10.0,"2,7 km SW of Licenciado Adolfo López Mateos Int Apt (TLC/MMTO), Toluca",w/o,2025,12,Medium,2.3978952727983707,20250.0,389,497
+2025-12-09,Antonov An-22A,RF-08832,8 VTAP Russian Air Force,8.0,"near Ivankovo in the Uvodskoye Reservoir, Ivanovo Oblast",w/o,2025,12,Medium,2.1972245773362196,16200.0,68,3
+2025-11-25,Let L-410UVP,AVIONS-416,"Nari Air, opf Samaritan’s Purse",3.0,"near Rupchier Boma, Guat Payam",w/o,2025,11,Low,1.3862943611198906,6075.0,533,624
+2025-10-28,Cessna 208B Grand Caravan,5Y-CCA,Mombasa Air Safari,11.0,near Kwale,w/o,2025,10,Medium,2.4849066497880004,22275.0,358,611
+2025-10-16,Hawker 800XP,XA-JMR,Aereo Lineas del Centro SA,3.0,"near Bath, MI",w/o,2025,10,Low,1.3862943611198906,6075.0,492,27
+2025-10-03,Antonov An-2P,RA-70350,Borus Aircompany,2.0,"40 km from Tanzybei, Ermakovsky district, Krasnoyarsk Krai",w/o,2025,10,Low,1.0986122886681098,4050.0,79,210
+2025-09-24,Learjet 55,YV3440,"Jet Industries, S.A.",2.0,Caracas-Simón Bolívar Int'l Airport (CCS),w/o,2025,9,Low,1.0986122886681098,4050.0,527,488
+2025-09-09,Antonov An-2R,RA-33675,Khimavia Ltd,1.0,"near Morozov, Volgodonsk district, Rostov Oblast",w/o,2025,9,Low,0.6931471805599453,2025.0,80,525
+2025-08-16,Antonov An-2R,9S-GZP,,6.0,34 km from Kisangani,w/o,2025,8,Medium,1.9459101490553132,12150.0,80,1034
+2025-08-05,Beechcraft 300 Super King Air,N534AW,CSI Aviation Inc,4.0,"Chinle Municipal Airport (E91), Chinle, AZ",w/o,2025,8,Low,1.6094379124341003,8100.0,107,225
+2025-07-29,Cessna 208B Grand Caravan ,4292,Aviación Militar Bolivariana (AMB),7.0,"14 km east of Puerto Ayacucho airport, Amazonas ",w/o,2025,7,Medium,2.0794415416798357,14175.0,360,162
+2025-07-24,Antonov An-24RV,RA-47315,Angara Airlines,48.0,15 km SW of Tynda Airport (TYD/UHBW),w/o,2025,7,Medium,3.8918202981106265,97200.0,70,136
+2025-07-13,Beechcraft B200 Super King Air,PH-ZAZ,Zeusch Aviation BV,4.0,London Southend Airport (SEN/EGMC),w/o,2025,7,Low,1.6094379124341003,8100.0,116,1028
+2025-06-06,Let L-410UVP-E9,TG-TJG,Inversiones 777 S.A.,3.0,near Pavencul,w/o,2025,6,Low,1.3862943611198906,6075.0,537,468
+2025-06-03,Cessna 500 Citation I,YV3217,Automaquinarias Occidentales,5.0,15 nm E of Caracas-Simón Bolívar International Airport (CCS/SVMI),w/o,2025,6,Low,1.791759469228055,10125.0,363,158
+2025-05-29,Lockheed P-3CK Orion,100917,South Korean Navy,4.0,ESE of Pohang Air Base,w/o,2025,5,Low,1.6094379124341003,8100.0,547,833
+2025-05-22,Cessna S550 Citation S/II,N666DS,Daviator LLC,6.0,"near Montgomery-Gibbs Executive Airport (MYF/KMYF), San Diego, CA",w/o,2025,5,Medium,1.9459101490553132,12150.0,397,294
+2025-05-03,Boeing 737-290C Adv.,5Y-CKD,"IBM Airlines, opf South Sudan Air Force",20.0,Nyala Airport (UYL/HSNN),w/o,2025,5,Medium,3.044522437723423,40500.0,136,447
+2025-04-25,Viking DHC-6-400 Twin Otter,36964,Royal Thai Police Wing,6.0,"off Hua Hin Airport (HHQ/VTPH), Cha-am, Phetchaburi",w/o,2025,4,Medium,1.9459101490553132,12150.0,587,744
+2025-04-17,Cessna 208B Grand Caravan EX,V3-HIG,Tropic Air,1.0,near Corozal ,non,2025,4,Low,0.6931471805599453,2025.0,359,931
+2025-03-22,de Havilland Canada DHC-5D Buffalo,5Y-RBA,Trident Aviation,5.0,24 km southwest of Mogadishu,w/o,2025,3,Low,1.791759469228055,10125.0,595,929
+2025-03-17,British Aerospace BAe-3212 Jetstream 32,HR-AYW,LANHSA - Línea Aérea Nacional de Honduras S.A,12.0,"off Juan Manuel Gálvez International Airport (RTB/MHRO), Roatán",w/o,2025,3,Medium,2.5649493574615367,24300.0,329,533
+2025-03-13,Cessna 525A Citation CJ2+,N525CZ,LBL 525 CZ LLC,1.0,"near Mesquite Metro Airport (KHQZ), Mesquite, TX",w/o,2025,3,Low,0.6931471805599453,2025.0,372,539
+2025-02-14,Cessna 208A Cargomaster,N40EA,"Eagle Air Transport Inc , opb Skydive Palatka",1.0,"near Pierson, FL",w/o,2025,2,Low,0.6931471805599453,2025.0,357,315
+2025-02-10,Learjet 35A,N81VN,Chromed in Hollywood Inc,1.0,"Scottsdale Airport (SDL/KSDL), Scottsdale, AZ",sub,2025,2,Low,0.6931471805599453,2025.0,522,254
+2025-02-06,Cessna 208B Grand Caravan EX,N321BA,Bering Air,10.0,"near Nome, AK",w/o,2025,2,Medium,2.3978952727983707,20250.0,359,195
+2025-02-06,Beechcraft B300 King Air 350,N349CA,Metrea Special Aerospace,4.0,Ampatuan ,w/o,2025,2,Low,1.6094379124341003,8100.0,120,602
+2025-01-29,Cessna S550 Citation S/II,YV3561,"Ministry of Interior, Justice and Peace",3.0,"El Volcán sector, Baruta",w/o,2025,1,Low,1.3862943611198906,6075.0,397,606
+2025-01-29,Beechcraft 1900D,5X-RHB,"Light Air Services, lsf Eagle Air",20.0,GPOC Unity Airstrip,w/o,2025,1,Medium,3.044522437723423,40500.0,103,557
+2025-01-09,Cessna 525 CitationJet CJ1+,PR-GFS,Private,1.0,"Ubatuba Airport, SP (UBT/SDUB)",w/o,2025,1,Low,0.6931471805599453,2025.0,371,698
+2025-01-07,Cessna 208 Caravan 675,VH-WTY,Swan River Seaplanes,3.0,"off Rottnest Island, near Thomson Bay, WA",w/o,2025,1,Low,1.3862943611198906,6075.0,353,870
+2026-02-05,Embraer EMB-110P1 Bandeirante ,N316AF,Agape Flights Inc,2.0,"Zicaque area, S of Troupeau, SE of Jeremie, Grand’Anse",w/o,2026,2,Low,1.0986122886681098,4052.0,432,47
+2026-01-28,Beechcraft 1900D,HK-4709,"SEARCA-Servicio Aéreo de Capurgana Antes, opf SATENA",15.0,11.5 nm SE of Ocaña Airport (OCV),w/o,2026,1,Medium,2.772588722239781,30390.0,103,764
+2026-01-28,Learjet 45XR,VT-SSK,VSR Ventures Pvt Ltd,5.0,"Baramati Airport, Baramati, Pune district, Maharashtra",w/o,2026,1,Low,1.791759469228055,10130.0,526,976
+2026-01-25,Bombardier CL-600-2B16 Challenger 650,N10KJ,"KTKJ Challenger LLC, opb Arnold & Itkin",6.0,"Bangor International Airport (BGR/KBGR), Bangor, ME",w/o,2026,1,Medium,1.9459101490553132,12156.0,301,509
+2026-01-17,ATR 42-512,PK-THT,"Indonesia Air, opb Mar. and Fisheries Res Surveillance",10.0,"Mount Bulusaraung, Maros Regency, South Sulawesi",w/o,2026,1,Medium,2.3978952727983707,20260.0,3,463
+2026-01-10,Cessna 208B Grand Caravan EX,VT-KSS,IndiaOne Air,1.0,10 km S of Rourkela Airport (RRK),sub,2026,1,Low,0.6931471805599453,2026.0,359,460

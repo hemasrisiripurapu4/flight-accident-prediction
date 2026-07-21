@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aviation Risk AI</title>
+
+<style>
+body {
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #020617, #1e293b);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 450px;
+    background: #0f172a;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.result {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.bar {
+    height: 10px;
+    background: #1e293b;
+    border-radius: 5px;
+    margin-bottom: 6px;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 5px;
+}
+
+.c0 { background:#3b82f6; }
+.c1 { background:#22c55e; }
+.c2 { background:#f59e0b; }
+.c3 { background:#ef4444; }
+
+.upload {
+    margin-top: 20px;
+    border-top: 1px solid #334155;
+    padding-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>✈️ Aviation Risk Predictor</h1>
+
+<!-- MANUAL INPUT -->
+<input id="aircraft" placeholder="Aircraft Type Encoded">
+<input id="operator" placeholder="Operator Encoded">
+<input id="year" placeholder="Year (e.g., 2024)">
+<input id="month" placeholder="Month (1–12)">
+
+<button onclick="predict()">Predict</button>
+
+<div id="result" class="result"></div>
+<div id="bars"></div>
+
+<!-- CSV UPLOAD -->
+<div class="upload">
+<h3>Bulk Prediction (CSV)</h3>
+<input type="file" id="file">
+<button onclick="upload()">Upload & Download</button>
+</div>
+
+</div>
+
+<script>
+
+async function predict() {
+
+    const data = {
+        aircraft_type: document.getElementById("aircraft").value,
+        operator: document.getElementById("operator").value,
+        year: document.getElementById("year").value,
+        month: document.getElementById("month").value
+    };
+
+    const res = await fetch("/predict", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify(data)
+    });
+
+    const result = await res.json();
+
+    if(result.error){
+        alert(result.error);
+        return;
+    }
+
+    document.getElementById("result").innerHTML =
+        `<h2>${result.label}</h2>`;
+
+    const labels = ["No Fatalities","Low","Medium","High"];
+
+    let html = "";
+
+    result.probabilities.forEach((p,i)=>{
+        html += `
+            <div>${labels[i]} (${(p*100).toFixed(1)}%)</div>
+            <div class="bar">
+                <div class="fill c${i}" style="width:${p*100}%"></div>
+            </div>
+        `;
+    });
+
+    document.getElementById("bars").innerHTML = html;
+}
+
+async function upload(){
+
+    const fileInput = document.getElementById("file");
+
+    if(fileInput.files.length === 0){
+        alert("Please select a CSV file");
+        return;
+    }
+
+    const formData = new FormData();
+    formData.append("file", fileInput.files[0]);
+
+    const res = await fetch("/upload", {
+        method: "POST",
+        body: formData
+    });
+
+    if(res.headers.get("content-type").includes("application/json")){
+        const err = await res.json();
+        alert(err.error);
+        return;
+    }
+
+    const blob = await res.blob();
+    const url = window.URL.createObjectURL(blob);
+
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "predictions.csv";
+    a.click();
+}
+
+</script>
+
+</body>
+</html>
